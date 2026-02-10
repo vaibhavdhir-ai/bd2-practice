@@ -7,7 +7,7 @@ This is the practice repository for Builder Day 2.
 ## Quick Start
 
 ```bash
-git clone https://github.com/razorpay-ai-tools/bd2-practice.git
+git clone https://github.com/vaibhavdhir-ai/bd2-practice.git
 cd bd2-practice
 git checkout -b bd2-yourname
 # Edit CONTRIBUTORS.md — add your name
